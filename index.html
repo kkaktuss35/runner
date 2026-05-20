@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>Вечерний Забег</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="gameCanvas"></canvas>
+  
+  <div id="ui">
+    <div id="score">Очки: 0</div>
+    
+    <div id="startScreen">
+      <h1>🌆 Вечерний Забег</h1>
+      <p>Уворачивайся от мусора на дороге!</p>
+      <p>⌨️ Стрелки ← → или 🖱️ / 👆 Свайп</p>
+      <button id="startBtn">▶ Начать забег</button>
+    </div>
+
+    <div id="gameOverScreen" class="hidden">
+      <h2>💥 Столкновение!</h2>
+      <p id="finalScore">Очки: 0</p>
+      <button id="restartBtn">🔄 Попробовать снова</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
